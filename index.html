@@ -638,17 +638,25 @@ const fmtRp = n => "Rp " + Math.round(n).toLocaleString("id-ID");
 const fmtJpy = n => "¥ " + Math.round(n).toLocaleString("id-ID");
 const fmtUang = (n, c) => c === "JPY" ? fmtJpy(n) : fmtRp(n);
 const fmtPct = n => (n * 100).toFixed(1).replace(".0","") + "%";
+
+/* ============================================================
+   fmtJt — format ringkas untuk sumbu grafik / tooltip pendek
+   IDR : gaya Indonesia (rb / jt / M)
+   JPY : gaya Jepang (万 / 億). Di bawah 10.000 tampil angka asli
+         tanpa pembulatan, jadi ¥5.555 → "5.555", bukan "6 rb".
+   ============================================================ */
 const fmtJt = (n, c) => {
   if (c === "JPY") {
-    if (n >= 1e6) return (n/1e6).toFixed(1).replace(".0","") + " jt";
-    if (n >= 1e3) return (n/1e3).toFixed(0) + " rb";
-    return String(n);
+    if (n >= 1e8) return (n/1e8).toFixed(1).replace(".0","") + "億";
+    if (n >= 1e4) return (n/1e4).toFixed(1).replace(".0","") + "万";
+    return Math.round(n).toLocaleString("id-ID");
   }
   if (n >= 1e9) return (n/1e9).toFixed(1).replace(".0","") + " M";
   if (n >= 1e6) return (n/1e6).toFixed(1).replace(".0","") + " jt";
   if (n >= 1e3) return (n/1e3).toFixed(0) + " rb";
-  return String(n);
+  return String(Math.round(n));
 };
+
 const bulanDari = tgl => Number(tgl.slice(5,7));
 const tahunDari = tgl => Number(tgl.slice(0,4));
 const fmtTgl = tgl => { const [y,m,d] = tgl.split("-"); return `${d}/${m}/${y}`; };
