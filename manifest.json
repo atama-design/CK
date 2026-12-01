@@ -1,25 +1,20 @@
-{
-  "name": "Catatan Keuangan & Goals",
-  "short_name": "Keuangan",
-  "description": "Catatan keuangan pribadi multi-mata uang (IDR & JPY), transfer antar akun, dan target goals secara offline.",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#f4f6f8",
-  "theme_color": "#2563eb",
-  "icons": [
-    {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%232563eb'/%3E%3Ctext x='256' y='315' font-size='220' text-anchor='middle' fill='white' font-family='system-ui,sans-serif' font-weight='700'%3E%C2%A5%3C/text%3E%3C/svg%3E",
-      "sizes": "192x192",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%232563eb'/%3E%3Ctext x='256' y='315' font-size='220' text-anchor='middle' fill='white' font-family='system-ui,sans-serif' font-weight='700'%3E%C2%A5%3C/text%3E%3C/svg%3E",
-      "sizes": "512x512",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
-}
+‎{
+‎  "name": "Catatan Keuangan & Goals",
+‎  "short_name": "CK",
+‎  "start_url": "./index.html",
+‎  "display": "standalone",
+‎  "background_color": "#2563eb",
+‎  "theme_color": "#2563eb",
+‎  "icons": [
+‎    {
+‎      "src": "icon-192.png",
+‎      "sizes": "192x192",
+‎      "type": "image/png"
+‎    },
+‎    {
+‎      "src": "icon-512.png",
+‎      "sizes": "512x512",
+‎      "type": "image/png"
+‎    }
+‎  ]
+‎}
